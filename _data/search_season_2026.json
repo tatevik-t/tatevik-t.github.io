@@ -1,8 +1,8 @@
 {
   "year": 2026,
-  "updated_on": "2026-11-28",
-  "total": 217,
-  "tracker_total": 210,
+  "updated_on": "2026-11-29",
+  "total": 221,
+  "tracker_total": 214,
   "additional_achievement_ids": [
     "bostongene-2026",
     "deep-origin-2026",
@@ -40,12 +40,12 @@
     {
       "id": "applied-jobs",
       "label": "Applied jobs",
-      "value": 204,
+      "value": 208,
       "x": 335,
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 154
+      "ends_here": 158
     },
     {
       "id": "applied-phd",
@@ -160,7 +160,7 @@
       "color": "focus-ml",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -171,13 +171,13 @@
         "Research Scientist /",
         "Research Engineer"
       ],
-      "value": 85,
+      "value": 86,
       "x": 25,
       "y": 315,
       "color": "focus-research",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -188,13 +188,13 @@
         "AI Safety / ML Security /",
         "Interpretability"
       ],
-      "value": 37,
+      "value": 40,
       "x": 25,
       "y": 560,
       "color": "focus-safety",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -211,7 +211,7 @@
       "color": "focus-other",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities",
       "approximate": true
     }
@@ -307,25 +307,25 @@
       "value": 55,
       "color": "focus-ml",
       "label": "Approximate job focus: ML Engineer / Applied Scientist → Applied jobs",
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities"
     },
     {
       "source": 12,
       "target": 0,
-      "value": 85,
+      "value": 86,
       "color": "focus-research",
       "label": "Approximate job focus: Research Scientist / Research Engineer → Applied jobs",
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities"
     },
     {
       "source": 13,
       "target": 0,
-      "value": 37,
+      "value": 40,
       "color": "focus-safety",
       "label": "Approximate job focus: AI Safety / ML Security / Interpretability → Applied jobs",
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities"
     },
     {
@@ -334,29 +334,29 @@
       "value": 27,
       "color": "focus-other",
       "label": "Approximate job focus: Software / Data Science / Other → Applied jobs",
-      "percentage_total": 204,
+      "percentage_total": 208,
       "percentage_label": "job opportunities"
     }
   ],
   "category_totals": {
-    "jobs": 204,
+    "jobs": 208,
     "phd": 7,
     "other": 6
   },
-  "applied_total": 217,
+  "applied_total": 221,
   "applied_by_category": {
-    "jobs": 204,
+    "jobs": 208,
     "phd": 7,
     "other": 6
   },
-  "percentage_basis": "All 217 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
-  "included_tracker_total": 210,
+  "percentage_basis": "All 221 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
+  "included_tracker_total": 214,
   "excluded_withdrawn": 41,
   "flow_scale": 1.7,
   "job_focus": {
-    "total": 204,
+    "total": 208,
     "approximate": true,
-    "percentage_basis": "204 job opportunities; all other diagram percentages use 217 total opportunities.",
+    "percentage_basis": "208 job opportunities; all other diagram percentages use 221 total opportunities.",
     "method": "Approximate mutually exclusive role-focus classification using current tracker labels, established role-level audit, and the recorded duties of newly submitted roles. Explicit safety/security/interpretability context first, research roles next, ML/applied AI next, then software/data science/operations/other. General evaluation work alone does not establish AI safety.",
     "groups": [
       {
@@ -367,12 +367,12 @@
       {
         "id": "research",
         "label": "Research Scientist / Research Engineer",
-        "total": 85
+        "total": 86
       },
       {
         "id": "safety",
         "label": "AI Safety / ML Security / Interpretability",
-        "total": 37
+        "total": 40
       },
       {
         "id": "other",
@@ -706,26 +706,41 @@
         "ml": 1
       },
       "added_phds": 1
+    },
+    {
+      "application_date": "2026-11-29",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        407,
+        408,
+        409,
+        410
+      ],
+      "added_jobs": 4,
+      "focus_counts": {
+        "safety": 3,
+        "research": 1
+      }
     }
   ],
   "reconciliation": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "source_sheet": "Sheet1",
     "source_range": "A1:R480",
-    "included_tracker_records": 210,
-    "dated_tracker_records": 209,
+    "included_tracker_records": 214,
+    "dated_tracker_records": 213,
     "undated_tracker_records": 1,
-    "dated_tracker_jobs": 198,
+    "dated_tracker_jobs": 202,
     "undated_tracker_jobs": 1,
     "supplementary_job_decisions_without_current_matching_submission": 5,
     "supplementary_phd_decisions": 2,
-    "identified_jobs": 204,
-    "included_job_total": 204,
-    "included_overall_total": 217,
+    "identified_jobs": 208,
+    "included_job_total": 208,
+    "included_overall_total": 221,
     "tracker_status_counts": {
       "no response": 12,
       "rejected": 42,
-      "applied": 149,
+      "applied": 153,
       "interview": 4,
       "offer": 2,
       "OA": 1
@@ -734,7 +749,7 @@
     "user_reported_jobs_still_unidentified": 2,
     "included_unidentified_jobs": 0,
     "excluded_unidentified_jobs": 2,
-    "today_dated_jobs": 12,
+    "today_dated_jobs": 4,
     "join_rule": "Count each distinct role/application attempt once across tracker, decision evidence and prior user reports. Shared generic career URLs alone do not establish a duplicate. Unknown application dates are not submissions on the decision date.",
     "included_tracker_rows": {
       "jobs": [
@@ -936,7 +951,11 @@
         402,
         403,
         404,
-        405
+        405,
+        407,
+        408,
+        409,
+        410
       ],
       "phd": [
         12,
