@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "total": 221,
   "tracker_total": 214,
   "additional_achievement_ids": [
@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 49
+      "total": 50
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 158
+      "ends_here": 157
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 49,
+      "value": 50,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 43,
+      "value": 44,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1029,6 +1029,15 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "speechmatics-2026-11-25"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 99,
+      "date": "2026-11-30",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "firebird-project-manager-2026-11-30"
     }
   ]
 }
