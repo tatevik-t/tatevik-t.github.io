@@ -19,7 +19,7 @@
       "other": 3
     },
     "interview": {
-      "jobs": 7,
+      "jobs": 8,
       "phd": 2,
       "other": 1
     }
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 161
+      "ends_here": 160
     },
     {
       "id": "applied-phd",
@@ -100,12 +100,12 @@
     {
       "id": "interview-jobs",
       "label": "Interview · jobs",
-      "value": 7,
+      "value": 8,
       "x": 935,
       "y": 190,
       "color": "interview",
       "label_position": "above",
-      "ends_here": 3
+      "ends_here": 4
     },
     {
       "id": "interview-phd",
@@ -227,7 +227,7 @@
     {
       "source": 0,
       "target": 6,
-      "value": 6,
+      "value": 7,
       "color": "interview",
       "label": "Applied jobs → job interview"
     },
@@ -1028,6 +1028,14 @@
       "stage": "interview",
       "state": "completed",
       "completed": true
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 365,
+      "date": "2026-12-01",
+      "stage": "interview",
+      "state": "invited",
+      "completed": false
     }
   ],
   "tracker_outcome_updates": [
