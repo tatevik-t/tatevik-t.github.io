@@ -1,8 +1,8 @@
 {
   "year": 2026,
   "updated_on": "2026-12-01",
-  "total": 227,
-  "tracker_total": 220,
+  "total": 228,
+  "tracker_total": 221,
   "additional_achievement_ids": [
     "bostongene-2026",
     "deep-origin-2026",
@@ -28,7 +28,7 @@
     {
       "id": "offer",
       "label": "Accepted",
-      "total": 3
+      "total": 4
     },
     {
       "id": "rejected",
@@ -50,7 +50,7 @@
     {
       "id": "applied-phd",
       "label": "Applied PhDs",
-      "value": 8,
+      "value": 9,
       "x": 335,
       "y": 595,
       "color": "phd",
@@ -130,7 +130,7 @@
     {
       "id": "offer",
       "label": "Accepted",
-      "value": 3,
+      "value": 4,
       "x": 1295,
       "y": 650,
       "color": "offer",
@@ -343,27 +343,34 @@
       "value": 1,
       "color": "offer",
       "label": "Job interview → accepted"
+    },
+    {
+      "source": 1,
+      "target": 9,
+      "value": 1,
+      "color": "offer",
+      "label": "Applied PhDs → accepted; no recorded intermediate stage"
     }
   ],
   "category_totals": {
     "jobs": 213,
-    "phd": 8,
+    "phd": 9,
     "other": 6
   },
-  "applied_total": 227,
+  "applied_total": 228,
   "applied_by_category": {
     "jobs": 213,
-    "phd": 8,
+    "phd": 9,
     "other": 6
   },
-  "percentage_basis": "All 227 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
-  "included_tracker_total": 220,
+  "percentage_basis": "All 228 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
+  "included_tracker_total": 221,
   "excluded_withdrawn": 41,
   "flow_scale": 1.7,
   "job_focus": {
     "total": 213,
     "approximate": true,
-    "percentage_basis": "213 job opportunities; all other diagram percentages use 227 total opportunities.",
+    "percentage_basis": "213 job opportunities; all other diagram percentages use 228 total opportunities.",
     "method": "Approximate mutually exclusive role-focus classification using current tracker labels, established role-level audit, and the recorded duties of newly submitted roles. Explicit safety/security/interpretability context first, research roles next, ML/applied AI next, then software/data science/operations/other. General evaluation work alone does not establish AI safety.",
     "groups": [
       {
@@ -753,6 +760,18 @@
       ],
       "added_jobs": 0,
       "added_phds": 1
+    },
+    {
+      "outcome_date": "2026-07",
+      "date_precision": "month",
+      "recorded_on": "2026-12-01",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        416
+      ],
+      "added_jobs": 0,
+      "added_phds": 1,
+      "status": "offer"
     }
   ],
   "reconciliation": {
@@ -1100,6 +1119,16 @@
       "previous_status": "applied",
       "status": "offer",
       "added_applications": 0
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 416,
+      "outcome_date": "2026-07",
+      "date_precision": "month",
+      "recorded_on": "2026-12-01",
+      "previous_status": null,
+      "status": "offer",
+      "added_applications": 1
     }
   ]
 }
