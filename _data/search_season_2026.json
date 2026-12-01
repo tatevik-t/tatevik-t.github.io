@@ -15,7 +15,7 @@
   "stage_totals": {
     "assessment": {
       "jobs": 2,
-      "phd": 0,
+      "phd": 1,
       "other": 3
     },
     "interview": {
@@ -79,8 +79,8 @@
     },
     {
       "id": "assessment-phd",
-      "label": "Online assessment · PhD",
-      "value": 0,
+      "label": "Entrance exam · PhD",
+      "value": 1,
       "x": 635,
       "y": 595,
       "color": "assessment",
@@ -346,10 +346,17 @@
     },
     {
       "source": 1,
+      "target": 4,
+      "value": 1,
+      "color": "assessment",
+      "label": "Applied PhDs → entrance exam"
+    },
+    {
+      "source": 4,
       "target": 9,
       "value": 1,
       "color": "offer",
-      "label": "Applied PhDs → accepted; no recorded intermediate stage"
+      "label": "PhD entrance exam → accepted, without interview"
     }
   ],
   "category_totals": {
@@ -1055,6 +1062,16 @@
       "stage": "interview",
       "state": "invited",
       "completed": false
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 416,
+      "recorded_on": "2026-12-01",
+      "stage": "assessment",
+      "assessment_type": "entrance_exam",
+      "state": "completed",
+      "completed": true,
+      "interview": false
     }
   ],
   "tracker_outcome_updates": [
