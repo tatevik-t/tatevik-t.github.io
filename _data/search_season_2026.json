@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 50
+      "total": 51
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 160
+      "ends_here": 159
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 50,
+      "value": 51,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 44,
+      "value": 45,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1146,6 +1146,15 @@
       "previous_status": null,
       "status": "offer",
       "added_applications": 1
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 412,
+      "date": "2026-12-01",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "mechanize-2026-12-01"
     }
   ]
 }

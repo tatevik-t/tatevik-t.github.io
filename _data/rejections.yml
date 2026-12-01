@@ -4,8 +4,15 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Each organization uses its own icon; reuse it for repeat attempts and choose an unused icon for new organizations.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-11-30"
+reviewed_on: "2026-12-01"
 entries:
+  - id: mechanize-2026-12-01
+    company: Mechanize
+    date: "2026-12-01"
+    category: jobs
+    icon: key
+    quote: "we cannot move forward with your application."
+
   - id: firebird-project-manager-2026-11-30
     company: Firebird AI
     date: "2026-11-30"
