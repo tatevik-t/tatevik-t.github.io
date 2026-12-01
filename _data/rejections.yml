@@ -6,6 +6,13 @@
 # stages counts completed selection rounds after application; omit until confirmed.
 reviewed_on: "2026-12-01"
 entries:
+  - id: chai-discovery-2026-12-01
+    company: Chai Discovery
+    date: "2026-12-01"
+    category: jobs
+    icon: lamp
+    quote: "After careful review, we’ve decided not to move forward with your application."
+
   - id: mechanize-2026-12-01
     company: Mechanize
     date: "2026-12-01"
