@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v6
 
@@ -31,6 +34,19 @@ jobs:
         run: bundle exec jekyll build --strict_front_matter
         env:
           JEKYLL_ENV: production
+
+      - name: Save newly assigned company icons
+        if: github.ref == 'refs/heads/main'
+        run: |
+          bundle exec ruby .github/scripts/save_rejection_icons.rb
+          registry=_data/rejection_company_icons.json
+          if ! git diff --quiet -- "$registry"; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- "$registry"
+            git commit -m "Reserve rejection wall icons for new companies"
+            git push origin HEAD:refs/heads/main
+          fi
 
       - uses: actions/upload-pages-artifact@v5
         with:
