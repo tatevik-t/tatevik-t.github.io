@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "total": 233,
   "tracker_total": 226,
   "additional_achievement_ids": [
@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 52
+      "total": 53
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 163
+      "ends_here": 162
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 52,
+      "value": 53,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 46,
+      "value": 47,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1187,6 +1187,15 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "chai-discovery-2026-12-01"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 410,
+      "date": "2026-12-02",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "duolingo-2026-12-02"
     }
   ]
 }

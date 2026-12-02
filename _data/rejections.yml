@@ -4,8 +4,14 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-01"
+reviewed_on: "2026-12-02"
 entries:
+  - id: duolingo-2026-12-02
+    company: Duolingo
+    date: "2026-12-02"
+    category: jobs
+    quote: "After reviewing your application, we’ve decided not to move forward at this time."
+
   - id: chai-discovery-2026-12-01
     company: Chai Discovery
     date: "2026-12-01"
