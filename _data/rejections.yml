@@ -6,6 +6,18 @@
 # stages counts completed selection rounds after application; omit until confirmed.
 reviewed_on: "2026-12-03"
 entries:
+  - id: preference-model-2026-12-03
+    company: Preference Model
+    date: "2026-12-03"
+    category: jobs
+    quote: "We received a tremendous amount of applications and, after careful review, we will not be moving forward with your application at this time."
+
+  - id: lila-sciences-2026-12-03
+    company: Lila Sciences
+    date: "2026-12-03"
+    category: jobs
+    quote: "After careful consideration, we’ve decided not to move forward with your application at this time."
+
   - id: cartesia-2026-12-02
     company: Cartesia
     date: "2026-12-02"

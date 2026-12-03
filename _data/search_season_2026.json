@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 54
+      "total": 56
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 161
+      "ends_here": 159
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 54,
+      "value": 56,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 48,
+      "value": 50,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1205,6 +1205,24 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "cartesia-2026-12-02"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 222,
+      "date": "2026-12-03",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "lila-sciences-2026-12-03"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 205,
+      "date": "2026-12-03",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "preference-model-2026-12-03"
     }
   ]
 }
