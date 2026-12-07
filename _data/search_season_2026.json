@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-07",
   "total": 241,
   "tracker_total": 234,
   "additional_achievement_ids": [
@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 56
+      "total": 57
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 166
+      "ends_here": 165
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 56,
+      "value": 57,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 50,
+      "value": 51,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1264,6 +1264,15 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "preference-model-2026-12-03"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 148,
+      "date": "2026-12-07",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "ai-digest-2026-12-07"
     }
   ]
 }

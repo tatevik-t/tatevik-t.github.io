@@ -4,8 +4,14 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-03"
+reviewed_on: "2026-12-07"
 entries:
+  - id: ai-digest-2026-12-07
+    company: AI Digest
+    date: "2026-12-07"
+    category: jobs
+    quote: "After reviewing your application we've determined that there isn't an ideal fit at this time, and we will not be moving forward with your candidacy."
+
   - id: preference-model-2026-12-03
     company: Preference Model
     date: "2026-12-03"
