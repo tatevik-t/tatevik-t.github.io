@@ -6,6 +6,12 @@
 # stages counts completed selection rounds after application; omit until confirmed.
 reviewed_on: "2026-12-07"
 entries:
+  - id: transluce-2026-12-07
+    company: Transluce
+    date: "2026-12-07"
+    category: jobs
+    quote: "After careful consideration, we have decided not to move forward with your application at this time"
+
   - id: runway-2026-12-07
     company: Runway
     date: "2026-12-07"

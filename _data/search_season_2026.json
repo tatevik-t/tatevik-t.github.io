@@ -1,8 +1,8 @@
 {
   "year": 2026,
   "updated_on": "2026-12-07",
-  "total": 241,
-  "tracker_total": 234,
+  "total": 242,
+  "tracker_total": 235,
   "additional_achievement_ids": [
     "bostongene-2026",
     "deep-origin-2026",
@@ -33,14 +33,14 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 58
+      "total": 59
     }
   ],
   "nodes": [
     {
       "id": "applied-jobs",
       "label": "Applied jobs",
-      "value": 225,
+      "value": 226,
       "x": 335,
       "y": 150,
       "color": "source",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 58,
+      "value": 59,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -160,7 +160,7 @@
       "color": "focus-ml",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -171,13 +171,13 @@
         "Research Scientist /",
         "Research Engineer"
       ],
-      "value": 98,
+      "value": 99,
       "x": 25,
       "y": 315,
       "color": "focus-research",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -194,7 +194,7 @@
       "color": "focus-safety",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -211,7 +211,7 @@
       "color": "focus-other",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities",
       "approximate": true
     }
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 52,
+      "value": 53,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -307,16 +307,16 @@
       "value": 56,
       "color": "focus-ml",
       "label": "Approximate job focus: ML Engineer / Applied Scientist → Applied jobs",
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities"
     },
     {
       "source": 12,
       "target": 0,
-      "value": 98,
+      "value": 99,
       "color": "focus-research",
       "label": "Approximate job focus: Research Scientist / Research Engineer → Applied jobs",
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities"
     },
     {
@@ -325,7 +325,7 @@
       "value": 44,
       "color": "focus-safety",
       "label": "Approximate job focus: AI Safety / ML Security / Interpretability → Applied jobs",
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities"
     },
     {
@@ -334,7 +334,7 @@
       "value": 27,
       "color": "focus-other",
       "label": "Approximate job focus: Software / Data Science / Other → Applied jobs",
-      "percentage_total": 225,
+      "percentage_total": 226,
       "percentage_label": "job opportunities"
     },
     {
@@ -360,24 +360,24 @@
     }
   ],
   "category_totals": {
-    "jobs": 225,
+    "jobs": 226,
     "phd": 9,
     "other": 7
   },
-  "applied_total": 241,
+  "applied_total": 242,
   "applied_by_category": {
-    "jobs": 225,
+    "jobs": 226,
     "phd": 9,
     "other": 7
   },
-  "percentage_basis": "All 241 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
-  "included_tracker_total": 234,
+  "percentage_basis": "All 242 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
+  "included_tracker_total": 235,
   "excluded_withdrawn": 41,
   "flow_scale": 1.7,
   "job_focus": {
-    "total": 225,
+    "total": 226,
     "approximate": true,
-    "percentage_basis": "225 job opportunities; all other diagram percentages use 241 total opportunities.",
+    "percentage_basis": "226 job opportunities; all other diagram percentages use 242 total opportunities.",
     "method": "Approximate mutually exclusive role-focus classification using current tracker labels, established role-level audit, and the recorded duties of newly submitted roles. Explicit safety/security/interpretability context first, research roles next, ML/applied AI next, then software/data science/operations/other. General evaluation work alone does not establish AI safety.",
     "groups": [
       {
@@ -388,7 +388,7 @@
       {
         "id": "research",
         "label": "Research Scientist / Research Engineer",
-        "total": 98
+        "total": 99
       },
       {
         "id": "safety",
@@ -828,6 +828,18 @@
         "research": 3,
         "safety": 1
       }
+    },
+    {
+      "recorded_on": "2026-12-07",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        437
+      ],
+      "added_jobs": 1,
+      "focus_counts": {
+        "research": 1
+      },
+      "submission_method": "direct_outreach"
     }
   ],
   "reconciliation": {
@@ -1282,6 +1294,22 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "runway-2026-12-07"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "candidate_source_rows": [
+        214,
+        215,
+        216
+      ],
+      "date": "2026-12-07",
+      "previous_status": "applied",
+      "status": "rejected",
+      "role_match": "unresolved",
+      "affected_applications": 1,
+      "added_applications": 0,
+      "interview": false,
+      "rejection_id": "transluce-2026-12-07"
     }
   ]
 }
