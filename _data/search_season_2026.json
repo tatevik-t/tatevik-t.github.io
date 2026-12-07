@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 57
+      "total": 58
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 165
+      "ends_here": 164
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 57,
+      "value": 58,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 51,
+      "value": 52,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1273,6 +1273,15 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "ai-digest-2026-12-07"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 231,
+      "date": "2026-12-07",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "runway-2026-12-07"
     }
   ]
 }

@@ -6,6 +6,12 @@
 # stages counts completed selection rounds after application; omit until confirmed.
 reviewed_on: "2026-12-07"
 entries:
+  - id: runway-2026-12-07
+    company: Runway
+    date: "2026-12-07"
+    category: jobs
+    quote: "Unfortunately, after reviewing several applications for this role, we have decided to move forward with other candidates for the time being."
+
   - id: ai-digest-2026-12-07
     company: AI Digest
     date: "2026-12-07"
