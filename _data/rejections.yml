@@ -4,8 +4,14 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-08"
+reviewed_on: "2026-12-09"
 entries:
+  - id: dfki-multilingual-mi-11388-2026-12-09
+    company: German Research Centre for Artificial Intelligence (DFKI)
+    date: "2026-12-09"
+    category: jobs
+    quote: "We would like to inform you that we have concluded the selection process for this position without filling it. The position will be re-advertised in a revised form."
+
   - id: magic-2026-12-08
     company: Magic
     date: "2026-12-08"

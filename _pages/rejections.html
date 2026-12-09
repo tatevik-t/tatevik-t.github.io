@@ -63,6 +63,7 @@ rejection_wall: true
     <div class="rw-grid" id="rw-grid">
       {% for badge in badges %}
       {% assign entry = badge.items.first %}
+      {% assign badge_categories = badge.items | map: "category" | uniq | join: "," %}
       {% assign badge_icon = company_icons[badge.name] %}
       {% unless badge_icon %}
         {% for company in new_companies %}
@@ -76,7 +77,7 @@ rejection_wall: true
       {% for decision in badge.items %}
         {% if decision.stages != nil and decision.stages > max_stages %}{% assign max_stages = decision.stages %}{% endif %}
       {% endfor %}
-      <article class="rw-card rw-category-{{ entry.category }}" id="{{ entry.id }}" data-category="{{ entry.category }}" data-date="{{ entry.date }}" data-company="{{ entry.company | escape }}">
+      <article class="rw-card rw-category-{{ entry.category }}" id="{{ entry.id }}" data-category="{{ entry.category }}" data-categories="{{ badge_categories }}" data-date="{{ entry.date }}" data-company="{{ entry.company | escape }}">
         <button class="rw-badge-button" type="button" aria-haspopup="dialog" aria-controls="rw-dialog" aria-label="View {{ entry.company | escape }} badge, collected {{ badge.items.size }} {% if badge.items.size == 1 %}time{% else %}times{% endif %}{% if max_stages > 0 %}, highest recorded count: {{ max_stages }} {% if max_stages == 1 %}stage{% else %}stages{% endif %} after application{% endif %}">
           <span class="rw-medal" aria-hidden="true">
             <svg viewBox="0 0 140 150" focusable="false">

@@ -17,7 +17,7 @@
   var names = { jobs: 'job', phd: 'PhD', programs: 'program' };
   var collator = new Intl.Collator('en', { sensitivity: 'base' });
   var records = cards.map(function (card) {
-    return { card: card, text: card.textContent.toLocaleLowerCase(), company: card.dataset.company, date: card.dataset.date };
+    return { card: card, categories: (card.dataset.categories || card.dataset.category).split(','), text: card.textContent.toLocaleLowerCase(), company: card.dataset.company, date: card.dataset.date };
   });
 
   cards.forEach(function (card) {
@@ -53,7 +53,7 @@
       return sort.value === 'oldest' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date);
     });
     records.forEach(function (record) {
-      var match = (category === 'all' || record.card.dataset.category === category) && (!query || record.text.indexOf(query) !== -1);
+      var match = (category === 'all' || record.categories.indexOf(category) !== -1) && (!query || record.text.indexOf(query) !== -1);
       record.card.hidden = !match;
       if (match) visible++;
       grid.appendChild(record.card);
