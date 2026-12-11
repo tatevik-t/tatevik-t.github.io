@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-12-09",
+  "updated_on": "2026-12-11",
   "total": 252,
   "tracker_total": 245,
   "additional_achievement_ids": [
@@ -40,7 +40,7 @@
     {
       "id": "applied-jobs",
       "label": "Applied jobs",
-      "value": 236,
+      "value": 235,
       "x": 335,
       "y": 150,
       "color": "source",
@@ -50,7 +50,7 @@
     {
       "id": "applied-phd",
       "label": "Applied PhDs",
-      "value": 9,
+      "value": 10,
       "x": 335,
       "y": 595,
       "color": "phd",
@@ -160,7 +160,7 @@
       "color": "focus-ml",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -177,7 +177,7 @@
       "color": "focus-research",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -188,13 +188,13 @@
         "AI Safety / ML Security /",
         "Interpretability"
       ],
-      "value": 47,
+      "value": 46,
       "x": 25,
       "y": 580,
       "color": "focus-safety",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -211,7 +211,7 @@
       "color": "focus-other",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities",
       "approximate": true
     }
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 55,
+      "value": 54,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -248,7 +248,7 @@
     {
       "source": 1,
       "target": 10,
-      "value": 2,
+      "value": 3,
       "color": "rejected",
       "label": "Applied PhDs → rejected; no recorded interview path"
     },
@@ -307,7 +307,7 @@
       "value": 57,
       "color": "focus-ml",
       "label": "Approximate job focus: ML Engineer / Applied Scientist → Applied jobs",
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities"
     },
     {
@@ -316,16 +316,16 @@
       "value": 105,
       "color": "focus-research",
       "label": "Approximate job focus: Research Scientist / Research Engineer → Applied jobs",
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities"
     },
     {
       "source": 13,
       "target": 0,
-      "value": 47,
+      "value": 46,
       "color": "focus-safety",
       "label": "Approximate job focus: AI Safety / ML Security / Interpretability → Applied jobs",
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities"
     },
     {
@@ -334,7 +334,7 @@
       "value": 27,
       "color": "focus-other",
       "label": "Approximate job focus: Software / Data Science / Other → Applied jobs",
-      "percentage_total": 236,
+      "percentage_total": 235,
       "percentage_label": "job opportunities"
     },
     {
@@ -360,14 +360,14 @@
     }
   ],
   "category_totals": {
-    "jobs": 236,
-    "phd": 9,
+    "jobs": 235,
+    "phd": 10,
     "other": 7
   },
   "applied_total": 252,
   "applied_by_category": {
-    "jobs": 236,
-    "phd": 9,
+    "jobs": 235,
+    "phd": 10,
     "other": 7
   },
   "percentage_basis": "All 252 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
@@ -375,9 +375,9 @@
   "excluded_withdrawn": 41,
   "flow_scale": 1.6,
   "job_focus": {
-    "total": 236,
+    "total": 235,
     "approximate": true,
-    "percentage_basis": "236 job opportunities; all other diagram percentages use 252 total opportunities.",
+    "percentage_basis": "235 job opportunities; all other diagram percentages use 252 total opportunities.",
     "method": "Approximate mutually exclusive role-focus classification using current tracker labels, established role-level audit, and the recorded duties of newly submitted roles. Explicit safety/security/interpretability context first, research roles next, ML/applied AI next, then software/data science/operations/other. General evaluation work alone does not establish AI safety.",
     "groups": [
       {
@@ -393,7 +393,7 @@
       {
         "id": "safety",
         "label": "AI Safety / ML Security / Interpretability",
-        "total": 47
+        "total": 46
       },
       {
         "id": "other",
@@ -882,12 +882,12 @@
     "included_tracker_records": 245,
     "dated_tracker_records": 244,
     "undated_tracker_records": 1,
-    "dated_tracker_jobs": 230,
+    "dated_tracker_jobs": 229,
     "undated_tracker_jobs": 1,
     "supplementary_job_decisions_without_current_matching_submission": 5,
     "supplementary_phd_decisions": 2,
-    "identified_jobs": 236,
-    "included_job_total": 236,
+    "identified_jobs": 235,
+    "included_job_total": 235,
     "included_overall_total": 252,
     "tracker_status_counts": {
       "no response": 11,
@@ -911,7 +911,6 @@
         7,
         8,
         9,
-        11,
         12,
         13,
         15,
@@ -1138,6 +1137,7 @@
         442
       ],
       "phd": [
+        11,
         14,
         22,
         23,
@@ -1384,6 +1384,17 @@
       "status": "rejected",
       "reason": "position_closed_unfilled",
       "added_applications": 0,
+      "rejection_id": "dfki-multilingual-mi-11388-2026-12-09"
+    }
+  ],
+  "tracker_category_overrides": [
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 11,
+      "recorded_on": "2026-12-11",
+      "previous_category": "jobs",
+      "category": "phd",
+      "basis": "user_requested_display_grouping",
       "rejection_id": "dfki-multilingual-mi-11388-2026-12-09"
     }
   ]
