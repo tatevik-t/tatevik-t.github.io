@@ -373,7 +373,7 @@
   "percentage_basis": "All 267 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
   "included_tracker_total": 260,
   "excluded_withdrawn": 41,
-  "flow_scale": 1.5,
+  "flow_scale": 1.35,
   "job_focus": {
     "total": 250,
     "approximate": true,
