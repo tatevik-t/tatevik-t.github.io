@@ -4,8 +4,15 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-09"
+reviewed_on: "2026-12-12"
 entries:
+  - id: marble-2026-12-11
+    company: Marble
+    date: "2026-12-11"
+    category: jobs
+    stages: 1
+    quote: "We decided not to proceed with your application for the research role. We had a lot of talented candidates for the role and decided to continue the process with people that are already in the UK."
+
   - id: dfki-multilingual-mi-11388-2026-12-09
     company: German Research Centre for Artificial Intelligence (DFKI)
     date: "2026-12-09"

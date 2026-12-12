@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-12-11",
+  "updated_on": "2026-12-12",
   "total": 267,
   "tracker_total": 260,
   "additional_achievement_ids": [
@@ -19,7 +19,7 @@
       "other": 3
     },
     "interview": {
-      "jobs": 8,
+      "jobs": 9,
       "phd": 2,
       "other": 1
     }
@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 61
+      "total": 62
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 187
+      "ends_here": 186
     },
     {
       "id": "applied-phd",
@@ -100,7 +100,7 @@
     {
       "id": "interview-jobs",
       "label": "Interview · jobs",
-      "value": 8,
+      "value": 9,
       "x": 935,
       "y": 190,
       "color": "interview",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 61,
+      "value": 62,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -227,7 +227,7 @@
     {
       "source": 0,
       "target": 6,
-      "value": 7,
+      "value": 8,
       "color": "interview",
       "label": "Applied jobs → job interview"
     },
@@ -269,7 +269,7 @@
     {
       "source": 6,
       "target": 10,
-      "value": 3,
+      "value": 4,
       "color": "rejected",
       "label": "Job interview → rejected"
     },
@@ -939,10 +939,10 @@
     "included_overall_total": 267,
     "tracker_status_counts": {
       "no response": 11,
-      "rejected": 53,
+      "rejected": 54,
       "offer": 4,
       "interview": 5,
-      "applied": 186,
+      "applied": 185,
       "OA": 1
     },
     "user_reported_jobs_matched_to_tracker": 3,
@@ -1245,6 +1245,15 @@
         "status": "rejected",
         "latest_application_date": "2026-12-10"
       }
+    ],
+    "outcome_updates_after_census": [
+      {
+        "source_row": 438,
+        "date": "2026-12-11",
+        "recorded_on": "2026-12-12",
+        "interview": true,
+        "status": "rejected"
+      }
     ]
   },
   "tracker_stage_updates": [
@@ -1281,6 +1290,16 @@
       "state": "completed",
       "completed": true,
       "interview": false
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 438,
+      "recorded_on": "2026-12-12",
+      "stage": "interview",
+      "interview_type": "screening",
+      "state": "completed",
+      "completed": true,
+      "count": 1
     }
   ],
   "tracker_outcome_updates": [
@@ -1462,6 +1481,18 @@
       "reason": "position_closed_unfilled",
       "added_applications": 0,
       "rejection_id": "dfki-multilingual-mi-11388-2026-12-09"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 438,
+      "date": "2026-12-11",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "marble-2026-12-11",
+      "interview": true,
+      "completed_stages": 1,
+      "reason": "candidates_already_in_uk"
     }
   ],
   "tracker_category_overrides": [
