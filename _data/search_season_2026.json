@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "updated_on": "2026-12-14",
+  "updated_on": "2026-12-16",
   "total": 267,
   "tracker_total": 260,
   "additional_achievement_ids": [
@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 63
+      "total": 64
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 185
+      "ends_here": 184
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 63,
+      "value": 64,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -234,7 +234,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 55,
+      "value": 56,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -939,10 +939,10 @@
     "included_overall_total": 267,
     "tracker_status_counts": {
       "no response": 11,
-      "rejected": 55,
+      "rejected": 56,
       "offer": 4,
       "interview": 5,
-      "applied": 184,
+      "applied": 183,
       "OA": 1
     },
     "user_reported_jobs_matched_to_tracker": 3,
@@ -1258,6 +1258,12 @@
         "source_row": 223,
         "date": "2026-12-14",
         "status": "rejected"
+      },
+      {
+        "source_row": 454,
+        "date": "2026-12-15",
+        "recorded_on": "2026-12-16",
+        "status": "rejected"
       }
     ]
   },
@@ -1507,6 +1513,16 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "lila-sciences-scientific-evaluations-2026-12-14"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 454,
+      "date": "2026-12-15",
+      "recorded_on": "2026-12-16",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "livekit-2026-12-15"
     }
   ],
   "tracker_category_overrides": [

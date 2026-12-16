@@ -4,8 +4,14 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-14"
+reviewed_on: "2026-12-16"
 entries:
+  - id: livekit-2026-12-15
+    company: LiveKit
+    date: "2026-12-15"
+    category: jobs
+    quote: "We reviewed your background and decided to go a different direction for this one."
+
   - id: lila-sciences-scientific-evaluations-2026-12-14
     company: Lila Sciences
     date: "2026-12-14"
