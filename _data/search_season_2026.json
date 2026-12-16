@@ -1,8 +1,8 @@
 {
   "year": 2026,
   "updated_on": "2026-12-16",
-  "total": 267,
-  "tracker_total": 260,
+  "total": 277,
+  "tracker_total": 270,
   "additional_achievement_ids": [
     "bostongene-2026",
     "deep-origin-2026",
@@ -14,7 +14,7 @@
   ],
   "stage_totals": {
     "assessment": {
-      "jobs": 2,
+      "jobs": 4,
       "phd": 1,
       "other": 3
     },
@@ -28,7 +28,7 @@
     {
       "id": "offer",
       "label": "Accepted",
-      "total": 4
+      "total": 5
     },
     {
       "id": "rejected",
@@ -40,22 +40,22 @@
     {
       "id": "applied-jobs",
       "label": "Applied jobs",
-      "value": 250,
+      "value": 259,
       "x": 335,
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 184
+      "ends_here": 191
     },
     {
       "id": "applied-phd",
       "label": "Applied PhDs",
-      "value": 10,
+      "value": 11,
       "x": 335,
       "y": 595,
       "color": "phd",
       "label_position": "above",
-      "ends_here": 4
+      "ends_here": 5
     },
     {
       "id": "applied-other",
@@ -70,12 +70,12 @@
     {
       "id": "assessment-jobs",
       "label": "Online assessment · jobs",
-      "value": 2,
+      "value": 3,
       "x": 635,
       "y": 150,
       "color": "assessment",
       "label_position": "above",
-      "ends_here": 1
+      "ends_here": 2
     },
     {
       "id": "assessment-phd",
@@ -105,7 +105,7 @@
       "y": 190,
       "color": "interview",
       "label_position": "above",
-      "ends_here": 4
+      "ends_here": 3
     },
     {
       "id": "interview-phd",
@@ -130,7 +130,7 @@
     {
       "id": "offer",
       "label": "Accepted",
-      "value": 4,
+      "value": 5,
       "x": 1295,
       "y": 650,
       "color": "offer",
@@ -154,13 +154,13 @@
         "ML Engineer /",
         "Applied Scientist"
       ],
-      "value": 59,
+      "value": 61,
       "x": 25,
       "y": 120,
       "color": "focus-ml",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -171,13 +171,13 @@
         "Research Scientist /",
         "Research Engineer"
       ],
-      "value": 116,
+      "value": 121,
       "x": 25,
       "y": 315,
       "color": "focus-research",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -188,13 +188,13 @@
         "AI Safety / ML Security /",
         "Interpretability"
       ],
-      "value": 47,
+      "value": 49,
       "x": 25,
       "y": 580,
       "color": "focus-safety",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities",
       "approximate": true
     },
@@ -211,16 +211,26 @@
       "color": "focus-other",
       "label_position": "above",
       "ends_here": 0,
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities",
       "approximate": true
+    },
+    {
+      "id": "assessment-jobs-after-interview",
+      "label": "Take-home · jobs",
+      "value": 1,
+      "x": 1135,
+      "y": 150,
+      "color": "assessment",
+      "label_position": "above",
+      "ends_here": 1
     }
   ],
   "links": [
     {
       "source": 0,
       "target": 3,
-      "value": 2,
+      "value": 3,
       "color": "assessment",
       "label": "Applied jobs → online assessment (user-confirmed path)"
     },
@@ -304,28 +314,28 @@
     {
       "source": 11,
       "target": 0,
-      "value": 59,
+      "value": 61,
       "color": "focus-ml",
       "label": "Approximate job focus: ML Engineer / Applied Scientist → Applied jobs",
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities"
     },
     {
       "source": 12,
       "target": 0,
-      "value": 116,
+      "value": 121,
       "color": "focus-research",
       "label": "Approximate job focus: Research Scientist / Research Engineer → Applied jobs",
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities"
     },
     {
       "source": 13,
       "target": 0,
-      "value": 47,
+      "value": 49,
       "color": "focus-safety",
       "label": "Approximate job focus: AI Safety / ML Security / Interpretability → Applied jobs",
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities"
     },
     {
@@ -334,7 +344,7 @@
       "value": 28,
       "color": "focus-other",
       "label": "Approximate job focus: Software / Data Science / Other → Applied jobs",
-      "percentage_total": 250,
+      "percentage_total": 259,
       "percentage_label": "job opportunities"
     },
     {
@@ -357,43 +367,57 @@
       "value": 1,
       "color": "offer",
       "label": "PhD entrance exam → accepted, without interview"
+    },
+    {
+      "source": 0,
+      "target": 9,
+      "value": 1,
+      "color": "offer",
+      "label": "Applied jobs → accepted; selection stages not recorded"
+    },
+    {
+      "source": 6,
+      "target": 15,
+      "value": 1,
+      "color": "assessment",
+      "label": "Job screening interview → research take-home assessment"
     }
   ],
   "category_totals": {
-    "jobs": 250,
-    "phd": 10,
+    "jobs": 259,
+    "phd": 11,
     "other": 7
   },
-  "applied_total": 267,
+  "applied_total": 277,
   "applied_by_category": {
-    "jobs": 250,
-    "phd": 10,
+    "jobs": 259,
+    "phd": 11,
     "other": 7
   },
-  "percentage_basis": "All 267 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
-  "included_tracker_total": 260,
-  "excluded_withdrawn": 41,
-  "flow_scale": 1.35,
+  "percentage_basis": "All 277 included identifiable opportunities. Withdrawn records and two unidentified user-reported applications are excluded.",
+  "included_tracker_total": 270,
+  "excluded_withdrawn": 43,
+  "flow_scale": 1.25,
   "job_focus": {
-    "total": 250,
+    "total": 259,
     "approximate": true,
-    "percentage_basis": "250 job opportunities; all other diagram percentages use 267 total opportunities.",
+    "percentage_basis": "259 job opportunities; all other diagram percentages use 277 total opportunities.",
     "method": "Approximate mutually exclusive role-focus classification using current tracker labels, established role-level audit, and the recorded duties of newly submitted roles. Explicit safety/security/interpretability context first, research roles next, ML/applied AI next, then software/data science/operations/other. General evaluation work alone does not establish AI safety.",
     "groups": [
       {
         "id": "ml",
         "label": "ML Engineer / Applied Scientist",
-        "total": 59
+        "total": 61
       },
       {
         "id": "research",
         "label": "Research Scientist / Research Engineer",
-        "total": 116
+        "total": 121
       },
       {
         "id": "safety",
         "label": "AI Safety / ML Security / Interpretability",
-        "total": 47
+        "total": 49
       },
       {
         "id": "other",
@@ -921,35 +945,90 @@
         "research": 3,
         "ml": 2
       }
+    },
+    {
+      "application_date": "2026-05-30",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        460
+      ],
+      "added_jobs": 1,
+      "added_phds": 0,
+      "focus_counts": {
+        "research": 1
+      }
+    },
+    {
+      "application_date": "2026-12-14",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        449,
+        456,
+        461,
+        462,
+        463
+      ],
+      "added_jobs": 5,
+      "added_phds": 0,
+      "focus_counts": {
+        "research": 2,
+        "safety": 2,
+        "ml": 1
+      }
+    },
+    {
+      "application_date": "2026-12-15",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        268
+      ],
+      "added_jobs": 0,
+      "added_phds": 1,
+      "focus_counts": {}
+    },
+    {
+      "application_date": "2026-12-16",
+      "source_sheet": "Sheet1",
+      "source_rows": [
+        464,
+        465,
+        468
+      ],
+      "added_jobs": 3,
+      "added_phds": 0,
+      "focus_counts": {
+        "research": 2,
+        "ml": 1
+      }
     }
   ],
   "reconciliation": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-16",
     "source_sheet": "Sheet1",
     "source_range": "A1:R500",
-    "included_tracker_records": 260,
-    "dated_tracker_records": 259,
+    "included_tracker_records": 270,
+    "dated_tracker_records": 269,
     "undated_tracker_records": 1,
-    "dated_tracker_jobs": 244,
+    "dated_tracker_jobs": 253,
     "undated_tracker_jobs": 1,
     "supplementary_job_decisions_without_current_matching_submission": 5,
     "supplementary_phd_decisions": 2,
-    "identified_jobs": 250,
-    "included_job_total": 250,
-    "included_overall_total": 267,
+    "identified_jobs": 259,
+    "included_job_total": 259,
+    "included_overall_total": 277,
     "tracker_status_counts": {
       "no response": 11,
       "rejected": 56,
-      "offer": 4,
-      "interview": 5,
-      "applied": 183,
-      "OA": 1
+      "offer": 5,
+      "interview": 4,
+      "applied": 191,
+      "OA": 3
     },
     "user_reported_jobs_matched_to_tracker": 3,
     "user_reported_jobs_still_unidentified": 2,
     "included_unidentified_jobs": 0,
     "excluded_unidentified_jobs": 2,
-    "today_dated_jobs": 6,
+    "today_dated_jobs": 3,
     "join_rule": "Count each distinct role/application attempt once across tracker, decision evidence and prior user reports. Shared generic career URLs alone do not establish a duplicate. Unknown application dates are not submissions on the decision date.",
     "included_tracker_rows": {
       "jobs": [
@@ -1189,13 +1268,22 @@
         445,
         446,
         447,
+        449,
         450,
         451,
         452,
         453,
         454,
         455,
-        457
+        456,
+        457,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        468
       ],
       "phd": [
         11,
@@ -1205,6 +1293,7 @@
         72,
         213,
         218,
+        268,
         423
       ],
       "other": [
@@ -1230,7 +1319,7 @@
         "rejection_id": "transluce-2026-12-07"
       }
     ],
-    "current_tracker_unique_rows": 258,
+    "current_tracker_unique_rows": 268,
     "retained_historical_tracker_attempts": 2,
     "historical_tracker_attempts": [
       {
@@ -1246,26 +1335,7 @@
         "latest_application_date": "2026-12-10"
       }
     ],
-    "outcome_updates_after_census": [
-      {
-        "source_row": 438,
-        "date": "2026-12-11",
-        "recorded_on": "2026-12-12",
-        "interview": true,
-        "status": "rejected"
-      },
-      {
-        "source_row": 223,
-        "date": "2026-12-14",
-        "status": "rejected"
-      },
-      {
-        "source_row": 454,
-        "date": "2026-12-15",
-        "recorded_on": "2026-12-16",
-        "status": "rejected"
-      }
-    ]
+    "today_dated_phds": 0
   },
   "tracker_stage_updates": [
     {
@@ -1311,6 +1381,25 @@
       "state": "completed",
       "completed": true,
       "count": 1
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 155,
+      "date": "2026-12-16",
+      "stage": "assessment",
+      "assessment_type": "paper_review_and_research_plan",
+      "state": "issued",
+      "completed": false
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 175,
+      "date": "2026-12-16",
+      "stage": "assessment",
+      "assessment_type": "research_take_home",
+      "after": "screening_interview",
+      "state": "received",
+      "completed": false
     }
   ],
   "tracker_outcome_updates": [
@@ -1523,6 +1612,25 @@
       "status": "rejected",
       "added_applications": 0,
       "rejection_id": "livekit-2026-12-15"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 155,
+      "date": "2026-12-16",
+      "previous_status": "applied",
+      "interim_status": "rejected",
+      "interim_status_date": "2026-12-14",
+      "status": "OA",
+      "added_applications": 0
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 460,
+      "recorded_on": "2026-12-16",
+      "previous_status": null,
+      "status": "offer",
+      "added_applications": 1,
+      "selection_history": "not_recorded"
     }
   ],
   "tracker_category_overrides": [
@@ -1535,5 +1643,11 @@
       "basis": "user_requested_display_grouping",
       "rejection_id": "dfki-multilingual-mi-11388-2026-12-09"
     }
-  ]
+  ],
+  "assessment_path_totals": {
+    "jobs": {
+      "before_interview": 3,
+      "after_interview": 1
+    }
+  }
 }
