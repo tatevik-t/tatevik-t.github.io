@@ -6,6 +6,12 @@
 # stages counts completed selection rounds after application; omit until confirmed.
 reviewed_on: "2026-12-16"
 entries:
+  - id: inworld-models-serbia-2026-12-16
+    company: Inworld
+    date: "2026-12-16"
+    category: jobs
+    quote: "we think there isn’t a perfect match at this time, and we have decided not to proceed with your application."
+
   - id: livekit-2026-12-15
     company: LiveKit
     date: "2026-12-15"

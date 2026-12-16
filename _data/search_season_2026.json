@@ -33,7 +33,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "total": 64
+      "total": 65
     }
   ],
   "nodes": [
@@ -45,7 +45,7 @@
       "y": 150,
       "color": "source",
       "label_position": "above",
-      "ends_here": 191
+      "ends_here": 190
     },
     {
       "id": "applied-phd",
@@ -140,7 +140,7 @@
     {
       "id": "rejected",
       "label": "Rejected",
-      "value": 64,
+      "value": 65,
       "x": 1295,
       "y": 335,
       "color": "rejected",
@@ -244,7 +244,7 @@
     {
       "source": 0,
       "target": 10,
-      "value": 56,
+      "value": 57,
       "color": "rejected",
       "label": "Applied jobs → rejected; no recorded interview path"
     },
@@ -1018,10 +1018,10 @@
     "included_overall_total": 277,
     "tracker_status_counts": {
       "no response": 11,
-      "rejected": 56,
+      "rejected": 57,
       "offer": 5,
       "interview": 4,
-      "applied": 191,
+      "applied": 190,
       "OA": 3
     },
     "user_reported_jobs_matched_to_tracker": 3,
@@ -1335,7 +1335,14 @@
         "latest_application_date": "2026-12-10"
       }
     ],
-    "today_dated_phds": 0
+    "today_dated_phds": 0,
+    "outcome_updates_after_census": [
+      {
+        "source_row": 229,
+        "date": "2026-12-16",
+        "status": "rejected"
+      }
+    ]
   },
   "tracker_stage_updates": [
     {
@@ -1631,6 +1638,15 @@
       "status": "offer",
       "added_applications": 1,
       "selection_history": "not_recorded"
+    },
+    {
+      "source_sheet": "Sheet1",
+      "source_row": 229,
+      "date": "2026-12-16",
+      "previous_status": "applied",
+      "status": "rejected",
+      "added_applications": 0,
+      "rejection_id": "inworld-models-serbia-2026-12-16"
     }
   ],
   "tracker_category_overrides": [
