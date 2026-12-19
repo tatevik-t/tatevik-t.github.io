@@ -4,8 +4,20 @@
 # Omit position titles from notes; treat them as personal information in future entries.
 # Omit icon on new entries. The wall assigns one per company and saves it on publication.
 # stages counts completed selection rounds after application; omit until confirmed.
-reviewed_on: "2026-12-16"
+reviewed_on: "2026-12-19"
 entries:
+  - id: cohere-research-internship-winter-2027-2026-12-19
+    company: Cohere
+    date: "2026-12-19"
+    category: jobs
+    quote: "We wanted to let you know that we've finished hiring…"
+
+  - id: agentio-2026-12-18
+    company: Agentio
+    date: "2026-12-18"
+    category: jobs
+    quote: "After reviewing your application, we've determined that there isn't an ideal fit at this time, and we will not be moving forward with your candidacy."
+
   - id: inworld-models-serbia-2026-12-16
     company: Inworld
     date: "2026-12-16"
